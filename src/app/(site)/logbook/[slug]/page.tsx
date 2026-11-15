@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import { getServerSession } from "next-auth";
 import { prisma } from "@/lib/prisma";
 import { authOptions } from "@/app/api/auth/[...nextauth]/route";
-import { withMinLoad } from "@/lib/minLoad";
 import { toLogEntryDTO } from "@/lib/logbook";
 import LogEntryView from "@/components/space/LogEntryView";
 
@@ -34,9 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function LogEntryPage({ params }: Props) {
   const { slug } = await params;
-  const [row, session] = await withMinLoad(
-    Promise.all([prisma.logEntry.findUnique({ where: { slug } }), getServerSession(authOptions)])
-  );
+  const [row, session] = await Promise.all([prisma.logEntry.findUnique({ where: { slug } }), getServerSession(authOptions)]);
   // drafts are only visible to the signed-in admin (as a preview)
   if (!row || (!row.published && !session)) notFound();
 

@@ -2,9 +2,8 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import DiffusionLab from "@/components/space/DiffusionLab";
 import { prisma } from "@/lib/prisma";
-import { minLoad } from "@/lib/minLoad";
 
-// Rendered per request so the minimum load time (and the launch loader) applies every visit
+// Rendered per request: it forwards to its Logbook post once that is published
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
@@ -24,7 +23,7 @@ async function publishedLog() {
 }
 
 export default async function DiffusionLabPage() {
-  const [log] = await Promise.all([publishedLog(), minLoad()]);
+  const log = await publishedLog();
   if (log) redirect(`/logbook/${log.slug}`);
   return <DiffusionLab />;
 }

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { prisma } from "@/lib/prisma";
 import Logbook from "@/components/space/Logbook";
-import { withMinLoad, withTimeout } from "@/lib/minLoad";
+import { withTimeout } from "@/lib/timeout";
 import { readingMinutes, toLogEntryDTO } from "@/lib/logbook";
 
 // Content is edited through the admin CMS, so always render fresh data
@@ -23,7 +23,7 @@ async function publishedEntries() {
 }
 
 export default async function LogbookPage() {
-  const rows = await withMinLoad(publishedEntries());
+  const rows = await publishedEntries();
   // list cards don't need the full Markdown body
   const entries = rows.map((row) => {
     const { body, ...entry } = toLogEntryDTO(row);

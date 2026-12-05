@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 174" width="560" height="174" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="560" height="174" fill="#0a0d1f"/>
+<text x="186" y="37" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">Real stories</text>
+<rect x="196" y="22" width="29.1" height="21" rx="4" fill="#8f97ba"/>
+<text x="232.12727272727273" y="37" font-size="12.5" fill="#e9ecf8" text-anchor="start" font-weight="600" font-family="ui-monospace, Menlo, Consolas, monospace">16.0</text>
+<text x="186" y="68" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">Real, via compressor</text>
+<rect x="196" y="53" width="36.5" height="21" rx="4" fill="#a58bff"/>
+<text x="239.47272727272727" y="68" font-size="12.5" fill="#e9ecf8" text-anchor="start" font-weight="600" font-family="ui-monospace, Menlo, Consolas, monospace">20.1</text>
+<text x="186" y="99" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">Left-to-right model</text>
+<rect x="196" y="84" width="40.1" height="21" rx="4" fill="#f4b26a"/>
+<text x="243.14545454545453" y="99" font-size="12.5" fill="#e9ecf8" text-anchor="start" font-weight="600" font-family="ui-monospace, Menlo, Consolas, monospace">22.1</text>
+<text x="186" y="130" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">Our NCM (laptop)</text>
+<rect x="196" y="115" width="278.2" height="21" rx="4" fill="#6ef2c8"/>
+<text x="481.23636363636365" y="130" font-size="12.5" fill="#e9ecf8" text-anchor="start" font-weight="600" font-family="ui-monospace, Menlo, Consolas, monospace">153.0</text>
+<text x="20" y="160" font-size="12" fill="#8f97ba" text-anchor="start" font-weight="400">Gen PPL: how surprised GPT-2 is by the text. Lower = more natural.</text>
+</svg>

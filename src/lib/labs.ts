@@ -2,6 +2,8 @@
 // A post picks a lab in the editor, then places markers like {lab:noise} on their own line in its
 // Markdown: as the reader scrolls past a marker, the lab switches to that frame.
 
+import { SQL_CHECKER_LAB } from "./labSqlChecker";
+
 export type LabFigure = { src: string; alt: string; caption?: string; pixelated?: boolean; narrow?: boolean };
 
 export type LabFrame = {
@@ -114,6 +116,7 @@ export const LABS: Record<string, Lab> = {
       },
     ],
   },
+  "sql-checker": SQL_CHECKER_LAB,
 };
 
 export const labFor = (key: string | null | undefined) => (key && key in LABS ? LABS[key] : null);

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 205" width="560" height="205" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="560" height="205" fill="#0a0d1f"/>
+<text x="186" y="37" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">Real TinyStories</text>
+<rect x="196" y="22" width="33.1" height="21" rx="4" fill="#8f97ba"/>
+<text x="236.10909090909092" y="37" font-size="12.5" fill="#e9ecf8" text-anchor="start" font-weight="600" font-family="ui-monospace, Menlo, Consolas, monospace">18.2</text>
+<text x="186" y="68" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">Paper's NCM</text>
+<rect x="196" y="53" width="38.7" height="21" rx="4" fill="#f4b26a"/>
+<text x="241.65454545454546" y="68" font-size="12.5" fill="#e9ecf8" text-anchor="start" font-weight="600" font-family="ui-monospace, Menlo, Consolas, monospace">21.3</text>
+<text x="186" y="99" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">Left-to-right (ours)</text>
+<rect x="196" y="84" width="40.2" height="21" rx="4" fill="#5aa9ff"/>
+<text x="243.21818181818182" y="99" font-size="12.5" fill="#e9ecf8" text-anchor="start" font-weight="600" font-family="ui-monospace, Menlo, Consolas, monospace">22.1</text>
+<text x="186" y="130" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">Our NCM, Kaggle</text>
+<rect x="196" y="115" width="202.7" height="21" rx="4" fill="#6ef2c8"/>
+<text x="405.72727272727275" y="130" font-size="12.5" fill="#e9ecf8" text-anchor="start" font-weight="600" font-family="ui-monospace, Menlo, Consolas, monospace">111.5</text>
+<text x="186" y="161" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">Our NCM, laptop*</text>
+<rect x="196" y="146" width="278.2" height="21" rx="4" fill="#a58bff"/>
+<text x="481.23636363636365" y="161" font-size="12.5" fill="#e9ecf8" text-anchor="start" font-weight="600" font-family="ui-monospace, Menlo, Consolas, monospace">153.0</text>
+<text x="20" y="191" font-size="12" fill="#8f97ba" text-anchor="start" font-weight="400">Gen PPL under GPT-2 small, 128 tokens. Lower = more natural.</text>
+</svg>

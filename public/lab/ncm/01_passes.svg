@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 212" width="560" height="212" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="560" height="212" fill="#0a0d1f"/>
+<text x="20" y="30" font-size="13" fill="#8f97ba" text-anchor="start" font-weight="600">Left-to-right: 64 passes, one token each</text>
+<rect x="20" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.35"/>
+<rect x="36" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.36"/>
+<rect x="52" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.37"/>
+<rect x="68" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.38"/>
+<rect x="84" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.39"/>
+<rect x="100" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.40"/>
+<rect x="116" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.41"/>
+<rect x="132" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.42"/>
+<rect x="148" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.43"/>
+<rect x="164" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.44"/>
+<rect x="180" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.45"/>
+<rect x="196" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.46"/>
+<rect x="212" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.47"/>
+<rect x="228" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.48"/>
+<rect x="244" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.49"/>
+<rect x="260" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.50"/>
+<rect x="276" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.52"/>
+<rect x="292" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.53"/>
+<rect x="308" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.54"/>
+<rect x="324" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.55"/>
+<rect x="340" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.56"/>
+<rect x="356" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.57"/>
+<rect x="372" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.58"/>
+<rect x="388" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.59"/>
+<rect x="404" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.60"/>
+<rect x="420" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.61"/>
+<rect x="436" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.62"/>
+<rect x="452" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.63"/>
+<rect x="468" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.64"/>
+<rect x="484" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.65"/>
+<rect x="500" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.66"/>
+<rect x="516" y="44" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.67"/>
+<rect x="20" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.68"/>
+<rect x="36" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.69"/>
+<rect x="52" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.70"/>
+<rect x="68" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.71"/>
+<rect x="84" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.72"/>
+<rect x="100" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.73"/>
+<rect x="116" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.74"/>
+<rect x="132" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.75"/>
+<rect x="148" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.76"/>
+<rect x="164" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.77"/>
+<rect x="180" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.78"/>
+<rect x="196" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.79"/>
+<rect x="212" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.80"/>
+<rect x="228" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.81"/>
+<rect x="244" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.82"/>
+<rect x="260" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.83"/>
+<rect x="276" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.85"/>
+<rect x="292" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.86"/>
+<rect x="308" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.87"/>
+<rect x="324" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.88"/>
+<rect x="340" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.89"/>
+<rect x="356" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.90"/>
+<rect x="372" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.91"/>
+<rect x="388" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.92"/>
+<rect x="404" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.93"/>
+<rect x="420" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.94"/>
+<rect x="436" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.95"/>
+<rect x="452" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.96"/>
+<rect x="468" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.97"/>
+<rect x="484" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.98"/>
+<rect x="500" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="0.99"/>
+<rect x="516" y="60" width="13" height="13" rx="2" fill="#f4b26a" fill-opacity="1.00"/>
+<text x="20" y="96" font-size="12" fill="#5a6187" text-anchor="start" font-weight="400">Pass 64 can't start until pass 63 is done.</text>
+<text x="20" y="132" font-size="13" fill="#8f97ba" text-anchor="start" font-weight="600">NCM: 7 passes, one whole level each</text>
+<rect x="20.0" y="146" width="67.4" height="29" rx="4" fill="#6ef2c8" fill-opacity="0.35"/>
+<text x="53.714285714285715" y="165" font-size="12" fill="#0a0d1f" text-anchor="middle" font-weight="700">1</text>
+<rect x="95.4" y="146" width="67.4" height="29" rx="4" fill="#6ef2c8" fill-opacity="0.46"/>
+<text x="129.14285714285714" y="165" font-size="12" fill="#0a0d1f" text-anchor="middle" font-weight="700">2</text>
+<rect x="170.9" y="146" width="67.4" height="29" rx="4" fill="#6ef2c8" fill-opacity="0.57"/>
+<text x="204.57142857142858" y="165" font-size="12" fill="#0a0d1f" text-anchor="middle" font-weight="700">4</text>
+<rect x="246.3" y="146" width="67.4" height="29" rx="4" fill="#6ef2c8" fill-opacity="0.68"/>
+<text x="280.0" y="165" font-size="12" fill="#0a0d1f" text-anchor="middle" font-weight="700">8</text>
+<rect x="321.7" y="146" width="67.4" height="29" rx="4" fill="#6ef2c8" fill-opacity="0.78"/>
+<text x="355.42857142857144" y="165" font-size="12" fill="#0a0d1f" text-anchor="middle" font-weight="700">16</text>
+<rect x="397.1" y="146" width="67.4" height="29" rx="4" fill="#6ef2c8" fill-opacity="0.89"/>
+<text x="430.8571428571429" y="165" font-size="12" fill="#0a0d1f" text-anchor="middle" font-weight="700">32</text>
+<rect x="472.6" y="146" width="67.4" height="29" rx="4" fill="#6ef2c8" fill-opacity="1.00"/>
+<text x="506.2857142857143" y="165" font-size="12" fill="#0a0d1f" text-anchor="middle" font-weight="700">64</text>
+<text x="20" y="196" font-size="12" fill="#5a6187" text-anchor="start" font-weight="400">Numbers are codes filled in at once, in that pass.</text>
+</svg>

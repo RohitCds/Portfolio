@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 236" width="560" height="236" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="560" height="236" fill="#0a0d1f"/>
+<text x="20" y="22" font-size="13" fill="#8f97ba" text-anchor="start" font-weight="600">Kaggle generator: loss at each level (lower = easier)</text>
+<line x1="54" x2="540" y1="190.0" y2="190.0" stroke="#262b4a"/>
+<text x="46" y="194.0" font-size="11" fill="#5a6187" text-anchor="end" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<line x1="54" x2="540" y1="140.0" y2="140.0" stroke="#262b4a"/>
+<text x="46" y="144.0" font-size="11" fill="#5a6187" text-anchor="end" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">3</text>
+<line x1="54" x2="540" y1="90.0" y2="90.0" stroke="#262b4a"/>
+<text x="46" y="94.0" font-size="11" fill="#5a6187" text-anchor="end" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">6</text>
+<line x1="54" x2="540" y1="40.0" y2="40.0" stroke="#262b4a"/>
+<text x="46" y="44.0" font-size="11" fill="#5a6187" text-anchor="end" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">9</text>
+<rect x="57.0" y="79.2" width="34.5" height="110.8" rx="3" fill="#a58bff"/>
+<text x="74.25" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<rect x="97.5" y="82.0" width="34.5" height="108.0" rx="3" fill="#a58bff"/>
+<text x="114.75" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">2</text>
+<rect x="138.0" y="90.0" width="34.5" height="100.0" rx="3" fill="#a58bff"/>
+<text x="155.25" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">3</text>
+<rect x="178.5" y="93.7" width="34.5" height="96.3" rx="3" fill="#a58bff"/>
+<text x="195.75" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">4</text>
+<rect x="219.0" y="97.2" width="34.5" height="92.8" rx="3" fill="#a58bff"/>
+<text x="236.25" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">5</text>
+<rect x="259.5" y="102.5" width="34.5" height="87.5" rx="3" fill="#a58bff"/>
+<text x="276.75" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">6</text>
+<rect x="300.0" y="112.8" width="34.5" height="77.2" rx="3" fill="#6ef2c8"/>
+<text x="317.25" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">7</text>
+<rect x="340.5" y="119.5" width="34.5" height="70.5" rx="3" fill="#6ef2c8"/>
+<text x="357.75" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">8</text>
+<rect x="381.0" y="132.8" width="34.5" height="57.2" rx="3" fill="#6ef2c8"/>
+<text x="398.25" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">9</text>
+<rect x="421.5" y="147.0" width="34.5" height="43.0" rx="3" fill="#6ef2c8"/>
+<text x="438.75" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">10</text>
+<rect x="462.0" y="171.2" width="34.5" height="18.8" rx="3" fill="#6ef2c8"/>
+<text x="479.25" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">11</text>
+<rect x="502.5" y="185.0" width="34.5" height="5.0" rx="3" fill="#6ef2c8"/>
+<text x="519.75" y="206" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">12</text>
+<line x1="54" x2="540" y1="51.4" y2="51.4" stroke="#f4b26a" stroke-dasharray="5 4"/>
+<text x="540" y="45.370563888010935" font-size="11" fill="#f4b26a" text-anchor="end" font-weight="400">pure guessing (8.32)</text>
+<text x="297.0" y="224" font-size="12" fill="#8f97ba" text-anchor="middle" font-weight="400">level (1 = the outline, 12 = the words)</text>
+</svg>

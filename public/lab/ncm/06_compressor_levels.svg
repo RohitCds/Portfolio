@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 226" width="560" height="226" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="560" height="226" fill="#0a0d1f"/>
+<text x="20" y="22" font-size="13" fill="#8f97ba" text-anchor="start" font-weight="600">Kaggle compressor: tokens rebuilt right from the first k levels</text>
+<line x1="54" x2="540" y1="180.0" y2="180.0" stroke="#262b4a"/>
+<text x="46" y="184.0" font-size="11" fill="#5a6187" text-anchor="end" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">0%</text>
+<line x1="54" x2="540" y1="145.0" y2="145.0" stroke="#262b4a"/>
+<text x="46" y="149.0" font-size="11" fill="#5a6187" text-anchor="end" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">25%</text>
+<line x1="54" x2="540" y1="110.0" y2="110.0" stroke="#262b4a"/>
+<text x="46" y="114.0" font-size="11" fill="#5a6187" text-anchor="end" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">50%</text>
+<line x1="54" x2="540" y1="75.0" y2="75.0" stroke="#262b4a"/>
+<text x="46" y="79.0" font-size="11" fill="#5a6187" text-anchor="end" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">75%</text>
+<line x1="54" x2="540" y1="40.0" y2="40.0" stroke="#262b4a"/>
+<text x="46" y="44.0" font-size="11" fill="#5a6187" text-anchor="end" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">100%</text>
+<rect x="57.0" y="168.9" width="34.5" height="11.1" rx="3" fill="#a58bff"/>
+<text x="74.25" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<rect x="97.5" y="168.4" width="34.5" height="11.6" rx="3" fill="#a58bff"/>
+<text x="114.75" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">2</text>
+<rect x="138.0" y="167.8" width="34.5" height="12.2" rx="3" fill="#a58bff"/>
+<text x="155.25" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">3</text>
+<rect x="178.5" y="167.0" width="34.5" height="13.0" rx="3" fill="#a58bff"/>
+<text x="195.75" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">4</text>
+<rect x="219.0" y="165.4" width="34.5" height="14.6" rx="3" fill="#a58bff"/>
+<text x="236.25" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">5</text>
+<rect x="259.5" y="162.7" width="34.5" height="17.3" rx="3" fill="#a58bff"/>
+<text x="276.75" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">6</text>
+<rect x="300.0" y="156.0" width="34.5" height="24.0" rx="3" fill="#a58bff"/>
+<text x="317.25" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">7</text>
+<rect x="340.5" y="145.3" width="34.5" height="34.7" rx="3" fill="#a58bff"/>
+<text x="357.75" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">8</text>
+<rect x="381.0" y="127.0" width="34.5" height="53.0" rx="3" fill="#a58bff"/>
+<text x="398.25" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">9</text>
+<rect x="421.5" y="103.9" width="34.5" height="76.1" rx="3" fill="#a58bff"/>
+<text x="438.75" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">10</text>
+<rect x="462.0" y="59.8" width="34.5" height="120.2" rx="3" fill="#a58bff"/>
+<text x="479.25" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">11</text>
+<rect x="502.5" y="41.9" width="34.5" height="138.1" rx="3" fill="#6ef2c8"/>
+<text x="519.75" y="196" font-size="11" fill="#e9ecf8" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">12</text>
+<text x="519.75" y="35.918000000000006" font-size="11.5" fill="#6ef2c8" text-anchor="middle" font-weight="600">98.6%</text>
+<text x="297.0" y="214" font-size="12" fill="#8f97ba" text-anchor="middle" font-weight="400">levels used</text>
+</svg>

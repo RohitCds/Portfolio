@@ -3,6 +3,7 @@
 // Markdown: as the reader scrolls past a marker, the lab switches to that frame.
 
 import { NCM_LAB } from "./labNcm";
+import { SQL_CHECKER_LAB } from "./labSqlChecker";
 
 export type LabFigure = { src: string; alt: string; caption?: string; pixelated?: boolean; narrow?: boolean };
 
@@ -117,6 +118,7 @@ export const LABS: Record<string, Lab> = {
     ],
   },
   ncm: NCM_LAB,
+  "sql-checker": SQL_CHECKER_LAB,
 };
 
 export const labFor = (key: string | null | undefined) => (key && key in LABS ? LABS[key] : null);

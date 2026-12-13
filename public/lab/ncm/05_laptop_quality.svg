@@ -9,7 +9,7 @@
 <text x="186" y="99" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">Left-to-right model</text>
 <rect x="196" y="84" width="40.1" height="21" rx="4" fill="#f4b26a"/>
 <text x="243.14545454545453" y="99" font-size="12.5" fill="#e9ecf8" text-anchor="start" font-weight="600" font-family="ui-monospace, Menlo, Consolas, monospace">22.1</text>
-<text x="186" y="130" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">Our NCM (laptop)</text>
+<text x="186" y="130" font-size="12.5" fill="#e9ecf8" text-anchor="end" font-weight="400">My NCM (laptop)</text>
 <rect x="196" y="115" width="278.2" height="21" rx="4" fill="#6ef2c8"/>
 <text x="481.23636363636365" y="130" font-size="12.5" fill="#e9ecf8" text-anchor="start" font-weight="600" font-family="ui-monospace, Menlo, Consolas, monospace">153.0</text>
 <text x="20" y="160" font-size="12" fill="#8f97ba" text-anchor="start" font-weight="400">Gen PPL: how surprised GPT-2 is by the text. Lower = more natural.</text>

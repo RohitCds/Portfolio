@@ -70,7 +70,7 @@ export const NCM_LAB: Lab = {
     {
       id: "kaggle",
       step: 4,
-      title: "Round two: bigger, on a free GPU",
+      title: "Round two: bigger, on a cloud GPU",
       figures: [
         {
           src: "06_compressor_levels.svg",
@@ -92,7 +92,7 @@ export const NCM_LAB: Lab = {
         },
         {
           src: "07_ppl_all.svg",
-          alt: "Bar chart of Gen PPL: real 18, paper's NCM 21, left-to-right 22, our Kaggle NCM 112, laptop NCM 153",
+          alt: "Bar chart of Gen PPL: real 18, paper's NCM 21, left-to-right 22, my Kaggle NCM 112, my laptop NCM 153",
           caption: "*The laptop run was scored on 64-token stories, the rest on 128.",
         },
       ],
@@ -139,7 +139,7 @@ export const NCM_LAB: Lab = {
       step: 6,
       title: "Run it yourself",
       figures: [],
-      note: "The laptop run takes about three hours on an M4. The bigger one runs on Kaggle's free GPUs.",
+      note: "The laptop run takes about three hours on an M4. The bigger one runs on Kaggle GPUs.",
     },
   ],
 };

@@ -24,11 +24,12 @@ type Form = {
   body: string;
   attachments: Attachment[];
   lab: string;
+  codeUrl: string;
   published: boolean;
 };
 
 const EMPTY: Form = {
-  title: "", slug: "", kind: "deep-dive", tags: "", summary: "", sourceTitle: "", sourceUrl: "", body: "", attachments: [], lab: "", published: false,
+  title: "", slug: "", kind: "deep-dive", tags: "", summary: "", sourceTitle: "", sourceUrl: "", body: "", attachments: [], lab: "", codeUrl: "", published: false,
 };
 
 const field =
@@ -63,7 +64,7 @@ export default function LogEntryEditor({ params }: { params: Promise<{ id: strin
       .then((e: LogEntryDTO) => {
         setForm({
           title: e.title, slug: e.slug, kind: e.kind, tags: e.tags.join(", "), summary: e.summary,
-          sourceTitle: e.sourceTitle ?? "", sourceUrl: e.sourceUrl ?? "", body: e.body, attachments: e.attachments, lab: e.lab ?? "", published: e.published,
+          sourceTitle: e.sourceTitle ?? "", sourceUrl: e.sourceUrl ?? "", body: e.body, attachments: e.attachments, lab: e.lab ?? "", codeUrl: e.codeUrl ?? "", published: e.published,
         });
         setMeta({ id: e.id, number: e.number, slug: e.slug, published: e.published });
       })
@@ -244,7 +245,7 @@ export default function LogEntryEditor({ params }: { params: Promise<{ id: strin
               />
             </label>
           </div>
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid gap-4 md:grid-cols-4">
             <label className="space-y-1">
               <span className="hud !text-[10px]">Source (paper, course, book): optional</span>
               <input value={form.sourceTitle} onChange={(e) => set("sourceTitle", e.target.value)} placeholder="Attention Is All You Need (Vaswani et al., 2017)" className={field} />
@@ -252,6 +253,10 @@ export default function LogEntryEditor({ params }: { params: Promise<{ id: strin
             <label className="space-y-1">
               <span className="hud !text-[10px]">Source link</span>
               <input value={form.sourceUrl} onChange={(e) => set("sourceUrl", e.target.value)} placeholder="https://arxiv.org/abs/1706.03762" className={field} />
+            </label>
+            <label className="space-y-1">
+              <span className="hud !text-[10px]">Code (your repo): optional</span>
+              <input value={form.codeUrl} onChange={(e) => set("codeUrl", e.target.value)} placeholder="https://github.com/RohitCds/…" className={field} />
             </label>
             <label className="space-y-1">
               <span className="hud !text-[10px]">Lab beside the post: optional</span>

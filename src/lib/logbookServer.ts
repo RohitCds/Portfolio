@@ -12,6 +12,7 @@ type EntryInput = {
   sourceUrl: string | null;
   attachments: Attachment[];
   lab: string | null;
+  codeUrl: string | null;
   published: boolean;
   slug: string;
 };
@@ -30,11 +31,13 @@ export function parseEntryInput(raw: unknown): { data: EntryInput } | { error: s
   const sourceTitle = str(b.sourceTitle, 200) || null;
   const sourceUrl = str(b.sourceUrl, 500) || null;
   const lab = str(b.lab, 40) || null;
+  const codeUrl = str(b.codeUrl, 500) || null;
 
   if (!title) return { error: "Title is required" };
   if (!summary) return { error: "Summary is required" };
   if (!(kind in LOG_KINDS)) return { error: "Unknown entry type" };
   if (sourceUrl && !isHttpUrl(sourceUrl)) return { error: "Source link must be an http(s) URL" };
+  if (codeUrl && !isHttpUrl(codeUrl)) return { error: "Code link must be an http(s) URL" };
   if (lab && !(lab in LABS)) return { error: "Unknown lab" };
 
   const rawTags = Array.isArray(b.tags) ? b.tags : typeof b.tags === "string" ? b.tags.split(",") : [];
@@ -59,7 +62,7 @@ export function parseEntryInput(raw: unknown): { data: EntryInput } | { error: s
   if (RESERVED_SLUGS.has(slug)) return { error: `"${slug}" is reserved; pick another slug` };
 
   return {
-    data: { title, summary, kind, tags, body, sourceTitle, sourceUrl, attachments, lab, published: b.published === true, slug },
+    data: { title, summary, kind, tags, body, sourceTitle, sourceUrl, attachments, lab, codeUrl, published: b.published === true, slug },
   };
 }
 

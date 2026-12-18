@@ -51,7 +51,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
             {visible ? `${logNumber(visible.number).toUpperCase()} · ${kind.label.toUpperCase()}` : "NOTES FROM THE FRONTIER"}
           </div>
           <div style={{ marginTop: 20, fontSize: visible && visible.title.length > 60 ? 58 : 72, fontWeight: 700, lineHeight: 1.08 }}>
-            {visible ? visible.title : "Study notes, deep dives and research-paper write-ups"}
+            {visible ? visible.title : "Experiments, rebuilt papers and study notes"}
           </div>
         </div>
 

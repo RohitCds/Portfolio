@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { FaGithub } from "react-icons/fa";
 import { HiArrowRight } from "react-icons/hi";
@@ -379,6 +380,24 @@ export default function OrbitSystem({ projects }: { projects: Project[] }) {
             </div>
           </Reveal>
         )}
+
+        {/* research is kept apart from builds: it lives in the Logbook */}
+        <Reveal>
+          <Link
+            href="/logbook"
+            className="glass group mt-6 flex flex-col gap-3 rounded-3xl p-5 transition hover:border-mint/40 sm:flex-row sm:items-center sm:justify-between sm:px-7"
+          >
+            <div>
+              <p className="hud !text-[10px]"><span className="text-mint">Beyond the system</span> · Research</p>
+              <p className="mt-1 text-star">
+                Looking for my research? Experiments, rebuilt papers and their labs are in the Logbook.
+              </p>
+            </div>
+            <span className="inline-flex shrink-0 items-center gap-1.5 font-mono text-xs text-mint">
+              Open the Logbook <HiArrowRight className="transition group-hover:translate-x-1" />
+            </span>
+          </Link>
+        </Reveal>
       </div>
 
       <ProjectDossier

@@ -36,7 +36,7 @@ export default function Image() {
         <div style={{ fontSize: 28, letterSpacing: 6, color: "#6ef2c8" }}>AI ENGINEER · FULL-STACK ML</div>
         <div style={{ marginTop: 20, fontSize: 96, fontWeight: 700, lineHeight: 1 }}>Rohit Shroff</div>
         <div style={{ marginTop: 28, fontSize: 34, color: "#8f97ba", maxWidth: 680 }}>
-          Projects, study notes and research write-ups, charted as a solar system.
+          Projects as a solar system, research with interactive labs, and articles.
         </div>
       </div>
     ),

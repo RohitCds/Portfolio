@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Logbook",
-  description: "Study notes, deep dives and research-paper write-ups by Rohit Shroff.",
+  description: "Research by Rohit Shroff: experiments, rebuilt papers and study notes, with interactive labs.",
 };
 
 // Never leave visitors on the loader: if the database is slow or down, show the "coming soon" view instead

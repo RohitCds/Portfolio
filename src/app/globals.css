@@ -295,3 +295,21 @@ body {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Transmissions: radio dish broadcasting rings, and per-article waveforms */
+@keyframes tx-wave {
+  0% { transform: scale(0.15); opacity: 0; }
+  12% { opacity: 0.9; }
+  100% { transform: scale(1); opacity: 0; }
+}
+.tx-wave { transform-box: fill-box; transform-origin: center; animation: tx-wave 3.6s cubic-bezier(0.2, 0.6, 0.3, 1) infinite; }
+@keyframes tx-bar {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.35); }
+}
+.tx-bars rect { transform-box: fill-box; transform-origin: center; transition: fill 0.3s; }
+.group:hover .tx-bars rect { animation: tx-bar 0.9s ease-in-out infinite; fill: #6ef2c8; }
+@media (prefers-reduced-motion: reduce) {
+  .tx-wave, .group:hover .tx-bars rect { animation: none; }
+  .tx-wave { opacity: 0.35; transform: scale(0.7); }
+}

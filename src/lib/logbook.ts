@@ -28,6 +28,7 @@ export type LogEntryDTO = {
   sourceUrl: string | null;
   attachments: Attachment[];
   lab: string | null;
+  codeUrl: string | null;
   published: boolean;
   publishedAt: string | null;
   createdAt: string;
@@ -92,6 +93,7 @@ export function toLogEntryDTO(row: {
   sourceUrl: string | null;
   attachments: unknown;
   lab: string | null;
+  codeUrl: string | null;
   published: boolean;
   publishedAt: Date | null;
   createdAt: Date;

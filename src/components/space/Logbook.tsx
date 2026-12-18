@@ -298,7 +298,7 @@ export default function Logbook({ entries }: { entries: LogListItem[] }) {
                 Notes from <span className="text-aurora">the frontier.</span>
               </h1>
               <p className={`mt-4 text-haze ${L.wide ? "max-w-sm" : "mx-auto max-w-xs"}`}>
-                What I&apos;m studying, in the open: deep dives, research-paper notes and the handwritten pages behind them.
+                My research, in the open: experiments I&apos;ve run, papers I&apos;ve rebuilt, and the study notes behind them.
               </p>
               <p className="hud mt-8 animate-pulse !text-[10px]">Scroll to power up the gadget ↓</p>
             </motion.div>
